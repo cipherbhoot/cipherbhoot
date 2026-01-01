@@ -1,4 +1,8 @@
 ## Hi there 👋
+# Welcome to CipherBhoot.
+Were we share cybersecurity notes, tools, and learning resources.
+
+
 
 <!--
 **cipherbhoot/cipherbhoot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
